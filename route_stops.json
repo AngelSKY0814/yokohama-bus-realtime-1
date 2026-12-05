@@ -1,0 +1,1164 @@
+{
+  "updated": "2026-12-05 21:33:12",
+  "routes": [
+    {
+      "courseId": "0001600644",
+      "route": "1系統",
+      "destination": "緑車庫前行",
+      "direction": "midori",
+      "stopCount": 8,
+      "stops": [
+        {
+          "name": "中山駅前",
+          "latitude": 35.514255,
+          "longitude": 139.53963
+        },
+        {
+          "name": "緑消防署前",
+          "latitude": 35.511729,
+          "longitude": 139.540134
+        },
+        {
+          "name": "中山町",
+          "latitude": 35.510926,
+          "longitude": 139.543182
+        },
+        {
+          "name": "中山小学校南",
+          "latitude": 35.510281,
+          "longitude": 139.54607
+        },
+        {
+          "name": "上山町",
+          "latitude": 35.509368,
+          "longitude": 139.549552
+        },
+        {
+          "name": "石神",
+          "latitude": 35.507996,
+          "longitude": 139.553102
+        },
+        {
+          "name": "白山ハイテクパーク",
+          "latitude": 35.507579,
+          "longitude": 139.555557
+        },
+        {
+          "name": "緑車庫前",
+          "latitude": 35.50677,
+          "longitude": 139.558122
+        }
+      ]
+    },
+    {
+      "courseId": "0001600642",
+      "route": "12系統",
+      "destination": "白山高校前行",
+      "direction": "hakusan",
+      "stopCount": 14,
+      "stops": [
+        {
+          "name": "中山駅前",
+          "latitude": 35.514255,
+          "longitude": 139.53963
+        },
+        {
+          "name": "緑消防署前",
+          "latitude": 35.511729,
+          "longitude": 139.540134
+        },
+        {
+          "name": "中山町",
+          "latitude": 35.510926,
+          "longitude": 139.543182
+        },
+        {
+          "name": "中山小学校南",
+          "latitude": 35.510281,
+          "longitude": 139.54607
+        },
+        {
+          "name": "上山町",
+          "latitude": 35.509368,
+          "longitude": 139.549552
+        },
+        {
+          "name": "石神",
+          "latitude": 35.507996,
+          "longitude": 139.553102
+        },
+        {
+          "name": "白山ハイテクパーク",
+          "latitude": 35.507579,
+          "longitude": 139.555557
+        },
+        {
+          "name": "緑車庫前",
+          "latitude": 35.506643,
+          "longitude": 139.558419
+        },
+        {
+          "name": "白山二丁目",
+          "latitude": 35.505785,
+          "longitude": 139.559696
+        },
+        {
+          "name": "白山中央",
+          "latitude": 35.504306,
+          "longitude": 139.55748
+        },
+        {
+          "name": "白山みどり",
+          "latitude": 35.50219,
+          "longitude": 139.553905
+        },
+        {
+          "name": "白山坂上",
+          "latitude": 35.500465,
+          "longitude": 139.551636
+        },
+        {
+          "name": "白山高校正門前",
+          "latitude": 35.498824,
+          "longitude": 139.550736
+        },
+        {
+          "name": "白山高校",
+          "latitude": 35.498778,
+          "longitude": 139.549405
+        }
+      ]
+    },
+    {
+      "courseId": "0001600633",
+      "route": "12系統",
+      "destination": "鴨居駅前行",
+      "direction": "kamoi",
+      "stopCount": 11,
+      "stops": [
+        {
+          "name": "中山駅前",
+          "latitude": 35.514255,
+          "longitude": 139.53963
+        },
+        {
+          "name": "緑消防署前",
+          "latitude": 35.511729,
+          "longitude": 139.540134
+        },
+        {
+          "name": "中山町",
+          "latitude": 35.510926,
+          "longitude": 139.543182
+        },
+        {
+          "name": "中山小学校南",
+          "latitude": 35.510281,
+          "longitude": 139.54607
+        },
+        {
+          "name": "上山町",
+          "latitude": 35.509368,
+          "longitude": 139.549552
+        },
+        {
+          "name": "石神",
+          "latitude": 35.507996,
+          "longitude": 139.553102
+        },
+        {
+          "name": "白山ハイテクパーク",
+          "latitude": 35.507579,
+          "longitude": 139.555557
+        },
+        {
+          "name": "緑車庫前",
+          "latitude": 35.506643,
+          "longitude": 139.558419
+        },
+        {
+          "name": "白山一丁目",
+          "latitude": 35.508783,
+          "longitude": 139.560301
+        },
+        {
+          "name": "鴨居橋",
+          "latitude": 35.509494,
+          "longitude": 139.563101
+        },
+        {
+          "name": "鴨居駅前",
+          "latitude": 35.510623,
+          "longitude": 139.567178
+        }
+      ]
+    },
+    {
+      "courseId": "0001601079",
+      "route": "12系統",
+      "destination": "西菅田団地行",
+      "direction": "nisisugeta",
+      "stopCount": 17,
+      "stops": [
+        {
+          "name": "中山駅前",
+          "latitude": 35.514255,
+          "longitude": 139.53963
+        },
+        {
+          "name": "緑消防署前",
+          "latitude": 35.511729,
+          "longitude": 139.540134
+        },
+        {
+          "name": "中山町",
+          "latitude": 35.510926,
+          "longitude": 139.543182
+        },
+        {
+          "name": "中山小学校南",
+          "latitude": 35.510281,
+          "longitude": 139.54607
+        },
+        {
+          "name": "上山町",
+          "latitude": 35.509368,
+          "longitude": 139.549552
+        },
+        {
+          "name": "石神",
+          "latitude": 35.507996,
+          "longitude": 139.553102
+        },
+        {
+          "name": "白山ハイテクパーク",
+          "latitude": 35.507579,
+          "longitude": 139.555557
+        },
+        {
+          "name": "緑車庫前",
+          "latitude": 35.506643,
+          "longitude": 139.558419
+        },
+        {
+          "name": "白山一丁目",
+          "latitude": 35.508783,
+          "longitude": 139.560301
+        },
+        {
+          "name": "鴨居橋",
+          "latitude": 35.509494,
+          "longitude": 139.563101
+        },
+        {
+          "name": "鴨居駅前",
+          "latitude": 35.51032,
+          "longitude": 139.567434
+        },
+        {
+          "name": "東通",
+          "latitude": 35.507251,
+          "longitude": 139.568346
+        },
+        {
+          "name": "南通（緑区）",
+          "latitude": 35.504418,
+          "longitude": 139.568277
+        },
+        {
+          "name": "原通",
+          "latitude": 35.503728,
+          "longitude": 139.57098
+        },
+        {
+          "name": "菅田町",
+          "latitude": 35.503164,
+          "longitude": 139.574461
+        },
+        {
+          "name": "西菅田団地入口",
+          "latitude": 35.500061,
+          "longitude": 139.576223
+        },
+        {
+          "name": "西菅田団地",
+          "latitude": 35.498008,
+          "longitude": 139.574229
+        }
+      ]
+    },
+    {
+      "courseId": "0001600669",
+      "route": "39系統",
+      "destination": "東本郷町経由 横浜駅西口行",
+      "direction": "yokohamasta.westgate",
+      "stopCount": 40,
+      "stops": [
+        {
+          "name": "中山駅前",
+          "latitude": 35.514255,
+          "longitude": 139.53963
+        },
+        {
+          "name": "緑消防署前",
+          "latitude": 35.511729,
+          "longitude": 139.540134
+        },
+        {
+          "name": "中山町",
+          "latitude": 35.510926,
+          "longitude": 139.543182
+        },
+        {
+          "name": "中山小学校南",
+          "latitude": 35.510281,
+          "longitude": 139.54607
+        },
+        {
+          "name": "上山町",
+          "latitude": 35.509368,
+          "longitude": 139.549552
+        },
+        {
+          "name": "石神",
+          "latitude": 35.507996,
+          "longitude": 139.553102
+        },
+        {
+          "name": "白山ハイテクパーク",
+          "latitude": 35.507579,
+          "longitude": 139.555557
+        },
+        {
+          "name": "緑車庫前",
+          "latitude": 35.506643,
+          "longitude": 139.558419
+        },
+        {
+          "name": "白山一丁目",
+          "latitude": 35.508783,
+          "longitude": 139.560301
+        },
+        {
+          "name": "鴨居橋",
+          "latitude": 35.509494,
+          "longitude": 139.563101
+        },
+        {
+          "name": "鴨居駅前",
+          "latitude": 35.510374,
+          "longitude": 139.567569
+        },
+        {
+          "name": "林光寺前",
+          "latitude": 35.510635,
+          "longitude": 139.571788
+        },
+        {
+          "name": "東観寺入口",
+          "latitude": 35.51141,
+          "longitude": 139.57616
+        },
+        {
+          "name": "御嶽前",
+          "latitude": 35.511202,
+          "longitude": 139.57882
+        },
+        {
+          "name": "東本郷町",
+          "latitude": 35.510548,
+          "longitude": 139.581742
+        },
+        {
+          "name": "泉谷寺団地前",
+          "latitude": 35.508408,
+          "longitude": 139.58773
+        },
+        {
+          "name": "泉谷寺前",
+          "latitude": 35.508551,
+          "longitude": 139.59079
+        },
+        {
+          "name": "小机辻",
+          "latitude": 35.508318,
+          "longitude": 139.595818
+        },
+        {
+          "name": "小机駅前",
+          "latitude": 35.508041,
+          "longitude": 139.599613
+        },
+        {
+          "name": "鳥山",
+          "latitude": 35.505373,
+          "longitude": 139.604189
+        },
+        {
+          "name": "又口橋",
+          "latitude": 35.503029,
+          "longitude": 139.607373
+        },
+        {
+          "name": "岸根",
+          "latitude": 35.500286,
+          "longitude": 139.610797
+        },
+        {
+          "name": "岸根谷戸",
+          "latitude": 35.498659,
+          "longitude": 139.612825
+        },
+        {
+          "name": "岸根山王下",
+          "latitude": 35.49747,
+          "longitude": 139.614874
+        },
+        {
+          "name": "篠原池",
+          "latitude": 35.496406,
+          "longitude": 139.617922
+        },
+        {
+          "name": "六角橋北町",
+          "latitude": 35.494629,
+          "longitude": 139.619801
+        },
+        {
+          "name": "六角橋６丁目",
+          "latitude": 35.492359,
+          "longitude": 139.620616
+        },
+        {
+          "name": "神橋小学校前",
+          "latitude": 35.490377,
+          "longitude": 139.621713
+        },
+        {
+          "name": "六角橋中町",
+          "latitude": 35.488651,
+          "longitude": 139.624094
+        },
+        {
+          "name": "六角橋",
+          "latitude": 35.486141,
+          "longitude": 139.626539
+        },
+        {
+          "name": "西神奈川２丁目",
+          "latitude": 35.484643,
+          "longitude": 139.628011
+        },
+        {
+          "name": "東白楽",
+          "latitude": 35.482808,
+          "longitude": 139.629752
+        },
+        {
+          "name": "神奈川公会堂入口",
+          "latitude": 35.481054,
+          "longitude": 139.631354
+        },
+        {
+          "name": "東神奈川駅西口",
+          "latitude": 35.478297,
+          "longitude": 139.633033
+        },
+        {
+          "name": "二ツ谷町",
+          "latitude": 35.474908,
+          "longitude": 139.63013
+        },
+        {
+          "name": "反町",
+          "latitude": 35.473119,
+          "longitude": 139.628515
+        },
+        {
+          "name": "青木橋",
+          "latitude": 35.470647,
+          "longitude": 139.626275
+        },
+        {
+          "name": "鶴屋町２丁目",
+          "latitude": 35.469161,
+          "longitude": 139.621564
+        },
+        {
+          "name": "鶴屋町３丁目",
+          "latitude": 35.468638,
+          "longitude": 139.619048
+        },
+        {
+          "name": "横浜駅西口",
+          "latitude": 35.467023,
+          "longitude": 139.621461
+        }
+      ]
+    },
+    {
+      "courseId": "0001600646",
+      "route": "1系統",
+      "destination": "中山駅前行",
+      "direction": "up",
+      "stopCount": 8,
+      "stops": [
+        {
+          "name": "緑車庫前",
+          "latitude": 35.506734,
+          "longitude": 139.557259
+        },
+        {
+          "name": "白山ハイテクパーク",
+          "latitude": 35.507561,
+          "longitude": 139.554425
+        },
+        {
+          "name": "石神",
+          "latitude": 35.508184,
+          "longitude": 139.551962
+        },
+        {
+          "name": "上山町",
+          "latitude": 35.50909,
+          "longitude": 139.549721
+        },
+        {
+          "name": "中山小学校南",
+          "latitude": 35.510129,
+          "longitude": 139.545853
+        },
+        {
+          "name": "中山町",
+          "latitude": 35.510499,
+          "longitude": 139.544258
+        },
+        {
+          "name": "西村橋",
+          "latitude": 35.513143,
+          "longitude": 139.541728
+        },
+        {
+          "name": "中山駅前",
+          "latitude": 35.514255,
+          "longitude": 139.53963
+        }
+      ]
+    },
+    {
+      "courseId": "0001601086",
+      "route": "12系統",
+      "destination": "中山駅前行",
+      "direction": "up",
+      "stopCount": 17,
+      "stops": [
+        {
+          "name": "西菅田団地",
+          "latitude": 35.498008,
+          "longitude": 139.574229
+        },
+        {
+          "name": "西菅田団地入口",
+          "latitude": 35.500523,
+          "longitude": 139.576491
+        },
+        {
+          "name": "菅田町",
+          "latitude": 35.503098,
+          "longitude": 139.574346
+        },
+        {
+          "name": "原通",
+          "latitude": 35.503684,
+          "longitude": 139.570648
+        },
+        {
+          "name": "南通（緑区）",
+          "latitude": 35.50461,
+          "longitude": 139.56802
+        },
+        {
+          "name": "東通",
+          "latitude": 35.507948,
+          "longitude": 139.568194
+        },
+        {
+          "name": "鴨居駅前",
+          "latitude": 35.510623,
+          "longitude": 139.567178
+        },
+        {
+          "name": "鴨居橋",
+          "latitude": 35.5094,
+          "longitude": 139.563082
+        },
+        {
+          "name": "白山一丁目",
+          "latitude": 35.508293,
+          "longitude": 139.559876
+        },
+        {
+          "name": "緑車庫前",
+          "latitude": 35.506734,
+          "longitude": 139.557259
+        },
+        {
+          "name": "白山ハイテクパーク",
+          "latitude": 35.507561,
+          "longitude": 139.554425
+        },
+        {
+          "name": "石神",
+          "latitude": 35.508184,
+          "longitude": 139.551962
+        },
+        {
+          "name": "上山町",
+          "latitude": 35.50909,
+          "longitude": 139.549721
+        },
+        {
+          "name": "中山小学校南",
+          "latitude": 35.510129,
+          "longitude": 139.545853
+        },
+        {
+          "name": "中山町",
+          "latitude": 35.510499,
+          "longitude": 139.544258
+        },
+        {
+          "name": "西村橋",
+          "latitude": 35.513143,
+          "longitude": 139.541728
+        },
+        {
+          "name": "中山駅前",
+          "latitude": 35.514255,
+          "longitude": 139.53963
+        }
+      ]
+    },
+    {
+      "courseId": "0001600637",
+      "route": "12系統",
+      "destination": "中山駅前行",
+      "direction": "up",
+      "stopCount": 11,
+      "stops": [
+        {
+          "name": "鴨居駅前",
+          "latitude": 35.510623,
+          "longitude": 139.567178
+        },
+        {
+          "name": "鴨居橋",
+          "latitude": 35.5094,
+          "longitude": 139.563082
+        },
+        {
+          "name": "白山一丁目",
+          "latitude": 35.508293,
+          "longitude": 139.559876
+        },
+        {
+          "name": "緑車庫前",
+          "latitude": 35.506734,
+          "longitude": 139.557259
+        },
+        {
+          "name": "白山ハイテクパーク",
+          "latitude": 35.507561,
+          "longitude": 139.554425
+        },
+        {
+          "name": "石神",
+          "latitude": 35.508184,
+          "longitude": 139.551962
+        },
+        {
+          "name": "上山町",
+          "latitude": 35.50909,
+          "longitude": 139.549721
+        },
+        {
+          "name": "中山小学校南",
+          "latitude": 35.510129,
+          "longitude": 139.545853
+        },
+        {
+          "name": "中山町",
+          "latitude": 35.510499,
+          "longitude": 139.544258
+        },
+        {
+          "name": "西村橋",
+          "latitude": 35.513143,
+          "longitude": 139.541728
+        },
+        {
+          "name": "中山駅前",
+          "latitude": 35.514255,
+          "longitude": 139.53963
+        }
+      ]
+    },
+    {
+      "courseId": "0001600636",
+      "route": "12系統",
+      "destination": "中山駅前行",
+      "direction": "up",
+      "stopCount": 13,
+      "stops": [
+        {
+          "name": "白山高校",
+          "latitude": 35.498778,
+          "longitude": 139.549405
+        },
+        {
+          "name": "白山坂上",
+          "latitude": 35.500567,
+          "longitude": 139.551548
+        },
+        {
+          "name": "白山みどり",
+          "latitude": 35.502297,
+          "longitude": 139.553833
+        },
+        {
+          "name": "白山中央",
+          "latitude": 35.504432,
+          "longitude": 139.557569
+        },
+        {
+          "name": "白山二丁目",
+          "latitude": 35.505682,
+          "longitude": 139.559469
+        },
+        {
+          "name": "緑車庫前",
+          "latitude": 35.506734,
+          "longitude": 139.557259
+        },
+        {
+          "name": "白山ハイテクパーク",
+          "latitude": 35.507561,
+          "longitude": 139.554425
+        },
+        {
+          "name": "石神",
+          "latitude": 35.508184,
+          "longitude": 139.551962
+        },
+        {
+          "name": "上山町",
+          "latitude": 35.50909,
+          "longitude": 139.549721
+        },
+        {
+          "name": "中山小学校南",
+          "latitude": 35.510129,
+          "longitude": 139.545853
+        },
+        {
+          "name": "中山町",
+          "latitude": 35.510499,
+          "longitude": 139.544258
+        },
+        {
+          "name": "西村橋",
+          "latitude": 35.513143,
+          "longitude": 139.541728
+        },
+        {
+          "name": "中山駅前",
+          "latitude": 35.514255,
+          "longitude": 139.53963
+        }
+      ]
+    },
+    {
+      "courseId": "0001600641",
+      "route": "39系統",
+      "destination": "東本郷町経由 中山駅前行",
+      "direction": "up",
+      "stopCount": 39,
+      "stops": [
+        {
+          "name": "横浜駅西口",
+          "latitude": 35.466536,
+          "longitude": 139.621308
+        },
+        {
+          "name": "鶴屋町２丁目",
+          "latitude": 35.469374,
+          "longitude": 139.622049
+        },
+        {
+          "name": "青木橋",
+          "latitude": 35.47168,
+          "longitude": 139.626867
+        },
+        {
+          "name": "反町",
+          "latitude": 35.473114,
+          "longitude": 139.628182
+        },
+        {
+          "name": "二ツ谷町",
+          "latitude": 35.474799,
+          "longitude": 139.629745
+        },
+        {
+          "name": "東神奈川駅西口",
+          "latitude": 35.479121,
+          "longitude": 139.632525
+        },
+        {
+          "name": "神奈川公会堂入口",
+          "latitude": 35.480782,
+          "longitude": 139.631209
+        },
+        {
+          "name": "東白楽",
+          "latitude": 35.483607,
+          "longitude": 139.628674
+        },
+        {
+          "name": "西神奈川２丁目",
+          "latitude": 35.484629,
+          "longitude": 139.627672
+        },
+        {
+          "name": "六角橋",
+          "latitude": 35.486116,
+          "longitude": 139.626214
+        },
+        {
+          "name": "六角橋中町",
+          "latitude": 35.488746,
+          "longitude": 139.623755
+        },
+        {
+          "name": "神橋小学校前",
+          "latitude": 35.490354,
+          "longitude": 139.621379
+        },
+        {
+          "name": "六角橋６丁目",
+          "latitude": 35.492063,
+          "longitude": 139.620534
+        },
+        {
+          "name": "六角橋北町",
+          "latitude": 35.49409,
+          "longitude": 139.619817
+        },
+        {
+          "name": "篠原池",
+          "latitude": 35.49637,
+          "longitude": 139.617597
+        },
+        {
+          "name": "岸根山王下",
+          "latitude": 35.497298,
+          "longitude": 139.614934
+        },
+        {
+          "name": "岸根谷戸",
+          "latitude": 35.498871,
+          "longitude": 139.612265
+        },
+        {
+          "name": "岸根",
+          "latitude": 35.500297,
+          "longitude": 139.610463
+        },
+        {
+          "name": "又口橋",
+          "latitude": 35.502282,
+          "longitude": 139.608072
+        },
+        {
+          "name": "鳥山",
+          "latitude": 35.505199,
+          "longitude": 139.604082
+        },
+        {
+          "name": "小机駅前",
+          "latitude": 35.50796,
+          "longitude": 139.599211
+        },
+        {
+          "name": "小机辻",
+          "latitude": 35.508104,
+          "longitude": 139.596679
+        },
+        {
+          "name": "泉谷寺前",
+          "latitude": 35.508352,
+          "longitude": 139.5917
+        },
+        {
+          "name": "泉谷寺団地前",
+          "latitude": 35.508305,
+          "longitude": 139.588359
+        },
+        {
+          "name": "東本郷町",
+          "latitude": 35.510466,
+          "longitude": 139.582201
+        },
+        {
+          "name": "御嶽前",
+          "latitude": 35.51128,
+          "longitude": 139.577705
+        },
+        {
+          "name": "東観寺入口",
+          "latitude": 35.511407,
+          "longitude": 139.575337
+        },
+        {
+          "name": "林光寺前",
+          "latitude": 35.510637,
+          "longitude": 139.571893
+        },
+        {
+          "name": "鴨居駅前",
+          "latitude": 35.510623,
+          "longitude": 139.567178
+        },
+        {
+          "name": "鴨居橋",
+          "latitude": 35.5094,
+          "longitude": 139.563082
+        },
+        {
+          "name": "白山一丁目",
+          "latitude": 35.508293,
+          "longitude": 139.559876
+        },
+        {
+          "name": "緑車庫前",
+          "latitude": 35.506734,
+          "longitude": 139.557259
+        },
+        {
+          "name": "白山ハイテクパーク",
+          "latitude": 35.507561,
+          "longitude": 139.554425
+        },
+        {
+          "name": "石神",
+          "latitude": 35.508184,
+          "longitude": 139.551962
+        },
+        {
+          "name": "上山町",
+          "latitude": 35.50909,
+          "longitude": 139.549721
+        },
+        {
+          "name": "中山小学校南",
+          "latitude": 35.510129,
+          "longitude": 139.545853
+        },
+        {
+          "name": "中山町",
+          "latitude": 35.510499,
+          "longitude": 139.544258
+        },
+        {
+          "name": "西村橋",
+          "latitude": 35.513143,
+          "longitude": 139.541728
+        },
+        {
+          "name": "中山駅前",
+          "latitude": 35.514255,
+          "longitude": 139.53963
+        }
+      ]
+    },
+    {
+      "courseId": "0001600635",
+      "route": "39系統",
+      "destination": "東本郷町経由 中山駅前行",
+      "direction": "up",
+      "stopCount": 34,
+      "stops": [
+        {
+          "name": "東神奈川駅西口",
+          "latitude": 35.479121,
+          "longitude": 139.632525
+        },
+        {
+          "name": "神奈川公会堂入口",
+          "latitude": 35.480782,
+          "longitude": 139.631209
+        },
+        {
+          "name": "東白楽",
+          "latitude": 35.483607,
+          "longitude": 139.628674
+        },
+        {
+          "name": "西神奈川２丁目",
+          "latitude": 35.484629,
+          "longitude": 139.627672
+        },
+        {
+          "name": "六角橋",
+          "latitude": 35.486116,
+          "longitude": 139.626214
+        },
+        {
+          "name": "六角橋中町",
+          "latitude": 35.488746,
+          "longitude": 139.623755
+        },
+        {
+          "name": "神橋小学校前",
+          "latitude": 35.490354,
+          "longitude": 139.621379
+        },
+        {
+          "name": "六角橋６丁目",
+          "latitude": 35.492063,
+          "longitude": 139.620534
+        },
+        {
+          "name": "六角橋北町",
+          "latitude": 35.49409,
+          "longitude": 139.619817
+        },
+        {
+          "name": "篠原池",
+          "latitude": 35.49637,
+          "longitude": 139.617597
+        },
+        {
+          "name": "岸根山王下",
+          "latitude": 35.497298,
+          "longitude": 139.614934
+        },
+        {
+          "name": "岸根谷戸",
+          "latitude": 35.498871,
+          "longitude": 139.612265
+        },
+        {
+          "name": "岸根",
+          "latitude": 35.500297,
+          "longitude": 139.610463
+        },
+        {
+          "name": "又口橋",
+          "latitude": 35.502282,
+          "longitude": 139.608072
+        },
+        {
+          "name": "鳥山",
+          "latitude": 35.505199,
+          "longitude": 139.604082
+        },
+        {
+          "name": "小机駅前",
+          "latitude": 35.50796,
+          "longitude": 139.599211
+        },
+        {
+          "name": "小机辻",
+          "latitude": 35.508104,
+          "longitude": 139.596679
+        },
+        {
+          "name": "泉谷寺前",
+          "latitude": 35.508352,
+          "longitude": 139.5917
+        },
+        {
+          "name": "泉谷寺団地前",
+          "latitude": 35.508305,
+          "longitude": 139.588359
+        },
+        {
+          "name": "東本郷町",
+          "latitude": 35.510466,
+          "longitude": 139.582201
+        },
+        {
+          "name": "御嶽前",
+          "latitude": 35.51128,
+          "longitude": 139.577705
+        },
+        {
+          "name": "東観寺入口",
+          "latitude": 35.511407,
+          "longitude": 139.575337
+        },
+        {
+          "name": "林光寺前",
+          "latitude": 35.510637,
+          "longitude": 139.571893
+        },
+        {
+          "name": "鴨居駅前",
+          "latitude": 35.510623,
+          "longitude": 139.567178
+        },
+        {
+          "name": "鴨居橋",
+          "latitude": 35.5094,
+          "longitude": 139.563082
+        },
+        {
+          "name": "白山一丁目",
+          "latitude": 35.508293,
+          "longitude": 139.559876
+        },
+        {
+          "name": "緑車庫前",
+          "latitude": 35.506734,
+          "longitude": 139.557259
+        },
+        {
+          "name": "白山ハイテクパーク",
+          "latitude": 35.507561,
+          "longitude": 139.554425
+        },
+        {
+          "name": "石神",
+          "latitude": 35.508184,
+          "longitude": 139.551962
+        },
+        {
+          "name": "上山町",
+          "latitude": 35.50909,
+          "longitude": 139.549721
+        },
+        {
+          "name": "中山小学校南",
+          "latitude": 35.510129,
+          "longitude": 139.545853
+        },
+        {
+          "name": "中山町",
+          "latitude": 35.510499,
+          "longitude": 139.544258
+        },
+        {
+          "name": "西村橋",
+          "latitude": 35.513143,
+          "longitude": 139.541728
+        },
+        {
+          "name": "中山駅前",
+          "latitude": 35.514255,
+          "longitude": 139.53963
+        }
+      ]
+    }
+  ]
+}
