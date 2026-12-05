@@ -6,100 +6,76 @@ from concurrent.futures import ThreadPoolExecutor
 
 courses = [
 {
-    "courseId": "0001601364",
-    "route": "41系統",
-    "destination": "下町会館経由 新横浜駅前行",
-    "direction": "shinyokohama"
+    "courseId": "0001600644",
+    "route": "1系統",
+    "destination": "緑車庫前行",
+    "direction": "midori"
 },
 {
-    "courseId": "0001600147",
-    "route": "41系統",
-    "destination": "太尾西住宅経由 新横浜駅前行",
-    "direction": "shinyokohama"
+    "courseId": "0001600642",
+    "route": "12系統",
+    "destination": "白山高校前行",
+    "direction": "hakusan"
 },
 {
-    "courseId": "0001600877",
-    "route": "41系統",
-    "destination": "太尾西住宅経由 港北車庫前行",
-    "direction": "shinyokohama"
+    "courseId": "0001600633",
+    "route": "12系統",
+    "destination": "鴨居駅前行",
+    "direction": "kamoi"
 },
 {
-    "courseId": "0001600822",
-    "route": "41系統",
-    "destination": "太尾西住宅経由 鶴見駅西口行",
-    "direction": "shinyokohama"
+    "courseId": "0001601079",
+    "route": "12系統",
+    "destination": "西菅田団地行",
+    "direction": "nisisugeta"
 },
 {
-    "courseId": "0001600828",
-    "route": "41系統",
-    "destination": "太尾西住宅経由 鶴見駅西口行",
-    "direction": "turumi"
+    "courseId": "0001600669",
+    "route": "39系統",
+    "destination": "東本郷町経由 横浜駅西口行",
+    "direction": "yokohamasta.westgate"
 },
+
 {
-    "courseId": "0001600809",
-    "route": "41系統",
-    "destination": "菊名駅前経由 鶴見駅西口行",
-    "direction": "turumi"
-},
-{
-    "courseId": "0001600839",
-    "route": "41系統",
-    "destination": "菊名駅前経由 鶴見駅西口行",
-    "direction": "turumi"
-},
-{
-    "courseId": "0001601360",
-    "route": "41系統",
-    "destination": "菊名駅前経由 新横浜駅前行",
+    "courseId": "0001600646",
+    "route": "1系統",
+    "destination": "中山駅前行",
     "direction": "up"
 },
+<!-- 西菅田団地発 -->
 {
-    "courseId": "0001601362",
-    "route": "41系統",
-    "destination": "菊名駅前経由 新横浜駅前行",
+    "courseId": "0001601086",
+    "route": "12系統",
+    "destination": "中山駅前行",
     "direction": "up"
 },
+<!-- 鴨居駅前発 -->
 {
-    "courseId": "0001601361",
-    "route": "41系統",
-    "destination": "菊名駅前経由 港北車庫前行",
+    "courseId": "0001600637",
+     "route": "12系統",
+    "destination": "中山駅前行",
     "direction": "up"
 },
+<!-- 白山高校発 -->
 {
-    "courseId": "0001600345",
-    "route": "41系統",
-    "destination": "太尾住宅経由 川向折返場行",
+    "courseId": "0001600636",
+    "route": "12系統",
+    "destination": "中山駅前行",
     "direction": "up"
 },
+<!-- 横浜駅西口発 -->
 {
-    "courseId": "0001601359",
-    "route": "41系統",
-    "destination": "太尾住宅経由 川向折返場行",
+    "courseId": "0001600641",
+    "route": "39系統",
+    "destination": "東本郷町経由 中山駅前行",
     "direction": "up"
 },
+<!-- 東神奈川駅西口発 -->
 {
-    "courseId": "0001601363",
-    "route": "41系統",
-    "destination": "下町会館前経由 中山駅北口行",
+    "courseId": "0001600635",
+    "route": "39系統",
+    "destination": "東本郷町経由 中山駅前行",
     "direction": "up"
-},
-{
-    "courseId": "0001601365",
-    "route": "41系統",
-    "destination": "下町会館前経由 中山駅北口行",
-    "direction": "up"
-},
-{
-    "courseId": "0001601272",
-    "route": "28系統",
-    "destination": "ららぽーと横浜経由 新羽駅行",
-    "direction": "nippa"
-},
-{
-    "courseId": "0001601271",
-    "route": "28系統",
-    "destination": "ららぽーと横浜経由 中山駅北口行",
-    "direction": "nippa"
 },
 ]
 
