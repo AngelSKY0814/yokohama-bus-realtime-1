@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>横浜市営バス リアルタイム表示1系統</title>
+<title>横浜市営バス バスロケーション1系統</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#f5f5f5;font-family:"Yu Gothic","Meiryo",sans-serif;position:relative;min-height:1650px;overflow:auto}
@@ -53,7 +53,7 @@ body{background:#f5f5f5;font-family:"Yu Gothic","Meiryo",sans-serif;position:rel
   /* 上部情報パネルも画面内に収める */
   .info-panel{
     position:fixed;
-    top:-200px;//バス取得した情報
+    top:-200px; /* バス取得した情報 */
     left:8px;
     right:8px;
     width:auto;
@@ -82,7 +82,8 @@ body{background:#f5f5f5;font-family:"Yu Gothic","Meiryo",sans-serif;position:rel
   <div class="status" id="routeStatus">路線情報を読み込んでいます...</div>
   <div class="bus-list" id="busList">取得中...</div>
 </div>
-    
+
+<script>
 /* ---------------------------------------
    画面に表示する共通停留所
 ---------------------------------------- */
@@ -438,7 +439,5 @@ async function start(){
 
 start();
 </script>
-</body>
-</html>
 </body>
 </html>
