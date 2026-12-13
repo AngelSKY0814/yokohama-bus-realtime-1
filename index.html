@@ -97,6 +97,60 @@ const displayTop={
   "上山町":900,"石神":1100,"白山ハイテクパーク":1300,"緑車庫前":1500,
 };
 
+/* ---------------------------------------
+   バス停ごとの時刻表リンク
+---------------------------------------- */
+const stationLinks = {
+  "中山駅前": "00090757",
+  "↑西村橋": "00090809",
+  "緑消防署前↓": "00091285",
+  "中山町": "00090758",
+  "中山小学校南": "00090800",
+  "上山町": "00090201",
+  "石神": "00090044",
+  "白山ハイテクパーク": "00090893",
+  "緑車庫前": "00091291",
+};
+/* ---------------------------------------
+   バス停名にリンクを設定
+---------------------------------------- */
+function createStationLink(stationName) {
+
+  const link = document.createElement("a");
+
+  const busstopId = stationLinks[stationName];
+
+  if (!busstopId) {
+    link.textContent = stationName;
+    return link;
+  }
+
+  link.href =
+    "https://navi.hamabus.city.yokohama.lg.jp/koutuu/pc/diagram/BusCourseSearch?busstopId="
+    + busstopId;
+
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = stationName;
+
+  return link;
+}
+  
+for(const name of stationNames){
+  const s=document.createElement("div");
+  s.className="station"; s.style.top=displayTop[name]+"px";
+  document.body.appendChild(s);
+
+  const n=document.createElement("div");
+  n.className="station-name"; n.style.top=displayTop[name]+"px";
+  // バス停名をリンクにして表示（ID未登録の停留所は通常の文字で表示）
+  n.appendChild(createStationLink(name));
+  document.body.appendChild(n);
+}
+
+let routeStopsData={};
+const busElements={};
+
 for(const name of stationNames){
   const s=document.createElement("div");
   s.className="station"; s.style.top=displayTop[name]+"px";
