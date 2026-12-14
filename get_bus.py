@@ -12,7 +12,7 @@ ROUTE_STOPS_FILE = "route_stops.json"
 
 # GPSが路線の線からどれくらい離れていても同じ区間とみなすか
 # 道路の反対側やGPS誤差を考慮して100mに設定
-MAX_ROUTE_DISTANCE_METERS = 100
+MAX_ROUTE_DISTANCE_METERS = 35
 
 courses = [
     {
