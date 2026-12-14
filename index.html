@@ -178,7 +178,8 @@ for(const name of stationNames){
 }
 
 let routeStopsData={};
-const busElements={};
+// 緑車庫前～中山駅前の路線から許容する距離
+const MAX_ROUTE_DISTANCE_METERS = 50;
 
 /* ---------------------------------------
    route_stops.json
@@ -303,15 +304,37 @@ function buildScreenRoute(route){
    バスGPSを路線の線分上へ投影
 ---------------------------------------- */
 function projectBus(bus,route){
+function projectBus(bus,route){
   const rs=buildScreenRoute(route);
   if(!rs) return null;
 
+  // 緑車庫前と中山駅前を探す
+  const greenIndex=rs.findIndex(s=>s.name==="緑車庫前");
+
+  const nakayamaIndex=rs.findIndex(s=>
+    s.name==="中山駅前" || s.name==="中山駅"
+  );
+
+  // どちらかが見つからなければ表示しない
+  if(greenIndex===-1 || nakayamaIndex===-1){
+    return null;
+  }
+
+  // 対象区間の開始・終了
+  const firstIndex=Math.min(greenIndex,nakayamaIndex);
+  const lastIndex=Math.max(greenIndex,nakayamaIndex);
+
   let best=null;
 
-  for(let i=0;i<rs.length-1;i++){
-    const a=rs[i],b=rs[i+1];
+  // 対象区間の線分だけを調べる
+  for(let i=firstIndex;i<lastIndex;i++){
+
+    const a=rs[i];
+    const b=rs[i+1];
+
     const info=segmentInfo(
-      a,b,
+      a,
+      b,
       Number(bus.latitude),
       Number(bus.longitude)
     );
@@ -320,7 +343,7 @@ function projectBus(bus,route){
       a.cumulativeDistance+
       info.length*info.t;
 
-    if(!best||info.error<best.error){
+    if(!best || info.error<best.error){
       best={
         error:info.error,
         ratio:info.t,
@@ -356,17 +379,20 @@ function routeDistanceToTop(projected){
 }
 
 function getAccurateBusTop(bus){
+
   const route=routeStopsData[String(bus.courseId)];
+
   if(!route) return null;
 
   const projected=projectBus(bus,route);
+
   if(!projected) return null;
 
-  /*
-    GPSが路線から大きく外れている場合でも
-    完全に消さず、最近区間に表示する。
-    これで実際のバスを突然消すことを防ぐ。
-  */
+  // 路線から50m以上離れていたら表示しない
+  if(projected.error > MAX_ROUTE_DISTANCE_METERS){
+    return null;
+  }
+
   return routeDistanceToTop(projected);
 }
 
@@ -441,11 +467,12 @@ async function updateBus(){
     }
 
     const data=await response.json();
-    const buses=Array.isArray(data.buses)?data.buses:[];
+    const allBuses=Array.isArray(data.buses)?data.buses:[];
 
-    document.getElementById("busCount").textContent=buses.length;
-    document.getElementById("updateTime").textContent=
-      data.updated||new Date().toLocaleTimeString("ja-JP");
+// 対象区間内のバスだけを残す
+const buses=allBuses.filter(bus=>{
+  return getAccurateBusTop(bus)!==null;
+});
 
     removeOldBuses(buses);
 
