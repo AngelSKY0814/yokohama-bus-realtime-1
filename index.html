@@ -196,7 +196,7 @@ async function loadRouteStops(){
   }
 
   document.getElementById("routeStatus").textContent=
-    "19路線の停留所情報を読み込みました。";
+    `${Object.keys(routeStopsData).length}コースの停留所情報を読み込みました。`;
 }
 
 /* ---------------------------------------
@@ -219,12 +219,13 @@ function segmentInfo(a,b,lat,lon){
   const dx=q.x-p.x, dy=q.y-p.y;
   const len2=dx*dx+dy*dy;
 
-  let t=0;
-  if(len2>0){
-    t=((x.x-p.x)*dx+(x.y-p.y)*dy)/len2;
+  if(len2===0){
+    return {t:0,error:Math.hypot(x.x-p.x,x.y-p.y),length:0};
   }
 
-  t=Math.max(0,Math.min(1,t));
+  // tを0～1に丸めない。
+  // 0未満・1超過なら、停留所間の区間より前後にいる可能性がある。
+  const t=((x.x-p.x)*dx+(x.y-p.y)*dy)/len2;
 
   const nx=p.x+dx*t, ny=p.y+dy*t;
   const error=Math.hypot(x.x-nx,x.y-ny);
@@ -232,7 +233,6 @@ function segmentInfo(a,b,lat,lon){
 
   return {t,error,length};
 }
-
 function distance(a,b){
   const base=(Number(a.latitude)+Number(b.latitude))/2;
   const p=toXY(a.latitude,a.longitude,base);
@@ -304,59 +304,56 @@ function buildScreenRoute(route){
    バスGPSを路線の線分上へ投影
 ---------------------------------------- */
 function projectBus(bus,route){
-function projectBus(bus,route){
   const rs=buildScreenRoute(route);
   if(!rs) return null;
 
-  // 緑車庫前と中山駅前を探す
-  const greenIndex=rs.findIndex(s=>s.name==="緑車庫前");
-
+  // 緑車庫前と中山駅前の位置を停留所データから探す
+  const greenIndex=rs.findIndex(s=>String(s.name).trim()==="緑車庫前");
   const nakayamaIndex=rs.findIndex(s=>
-    s.name==="中山駅前" || s.name==="中山駅"
+    ["中山駅前","中山駅"].includes(String(s.name).trim())
   );
 
-  // どちらかが見つからなければ表示しない
-  if(greenIndex===-1 || nakayamaIndex===-1){
-    return null;
-  }
+  // 2つの停留所が見つからないコースは表示しない
+  if(greenIndex===-1 || nakayamaIndex===-1) return null;
 
-  // 対象区間の開始・終了
   const firstIndex=Math.min(greenIndex,nakayamaIndex);
   const lastIndex=Math.max(greenIndex,nakayamaIndex);
 
+  const busLat=Number(bus.latitude);
+  const busLon=Number(bus.longitude);
+  if(!Number.isFinite(busLat) || !Number.isFinite(busLon)) return null;
+
   let best=null;
 
-  // 対象区間の線分だけを調べる
+  // 緑車庫前～中山駅前の区間に含まれる停留所間だけを判定
   for(let i=firstIndex;i<lastIndex;i++){
-
     const a=rs[i];
     const b=rs[i+1];
 
-    const info=segmentInfo(
-      a,
-      b,
-      Number(bus.latitude),
-      Number(bus.longitude)
-    );
+    const info=segmentInfo(a,b,busLat,busLon);
 
-    const routeDistance=
-      a.cumulativeDistance+
-      info.length*info.t;
+    // 線分の外側（停留所間より前・後）への投影は除外する。
+    // 以前のように端点へ丸めると、区間外のバスも拾ってしまう。
+    if(info.t<0 || info.t>1) continue;
 
     if(!best || info.error<best.error){
       best={
         error:info.error,
         ratio:info.t,
         segmentIndex:i,
-        routeDistance,
         stops:rs
       };
     }
   }
 
+  // 対象区間内のどの線分にも投影できなければ表示しない
+  if(!best) return null;
+
+  // 路線から離れすぎているGPSも表示しない
+  if(best.error>MAX_ROUTE_DISTANCE_METERS) return null;
+
   return best;
 }
-
 /* ---------------------------------------
    路線上の距離から画面topを求める
 ---------------------------------------- */
@@ -379,23 +376,14 @@ function routeDistanceToTop(projected){
 }
 
 function getAccurateBusTop(bus){
-
   const route=routeStopsData[String(bus.courseId)];
-
   if(!route) return null;
 
   const projected=projectBus(bus,route);
-
   if(!projected) return null;
-
-  // 路線から50m以上離れていたら表示しない
-  if(projected.error > MAX_ROUTE_DISTANCE_METERS){
-    return null;
-  }
 
   return routeDistanceToTop(projected);
 }
-
 /* ---------------------------------------
    バス作成・更新
 ---------------------------------------- */
@@ -479,6 +467,10 @@ const buses=allBuses.filter(bus=>{
     for(const bus of buses){
       updateBusPosition(bus);
     }
+
+    document.getElementById("busCount").textContent=String(buses.length);
+    document.getElementById("updateTime").textContent=
+      data.updated || new Date().toLocaleTimeString("ja-JP");
 
     const list=document.getElementById("busList");
     list.innerHTML="";
